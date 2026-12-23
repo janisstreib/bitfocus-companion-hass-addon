@@ -1,6 +1,6 @@
 name: "Bitfocus Companion"
 description: "Bitfocus Companion for Home Assistant"
-version: "0.3.52"
+version: "0.3.53"
 slug: "bitfocus_companion"
 init: false
 arch:
