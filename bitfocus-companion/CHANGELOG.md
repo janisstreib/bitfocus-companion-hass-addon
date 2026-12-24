@@ -1,3 +1,6 @@
+## 0.3.54
+Updated Companion docker image to 5.2.0-10431-main-37a4adc96a (beta)
+
 ## 0.3.53
 Updated Companion docker image to 5.2.0-10399-main-b884d2cd00 (beta)
 
