@@ -1,3 +1,6 @@
+## 0.3.56
+Updated Companion docker image to 5.2.0-10444-main-6ecd290571 (beta)
+
 ## 0.3.55
 Updated Companion docker image to 5.2.0-10432-main-c8eb14030a (beta)
 
